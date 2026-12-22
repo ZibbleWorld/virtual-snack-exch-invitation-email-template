@@ -1,0 +1,1 @@
+<html><body>Dear Residents of Wobbleton, we are excited to invite you to our Virtual Snack Exchange event! Join us this Friday at 6 PM for a night filled with delicious snacks and fun stories. Share your unique snack creations or simply join to taste some amazing treats. See you there!</body></html>
